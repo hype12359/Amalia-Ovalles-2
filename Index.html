@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aura Ovalles — Página simple</title>
+  <meta name="description" content="Página personal sencilla de Aura Ovalles con enlaces de contacto." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Aura Ovalles</h1>
+    <p class="subtitle">Bienvenidos — Contacto rápido</p>
+  </header>
+
+  <main class="container">
+    <figure class="profile">
+      <img src="foto.jpg" alt="Foto de Aura Ovalles" class="profile-img" />
+      <figcaption>Hola — Soy Aura Ovalles</figcaption>
+    </figure>
+
+    <nav class="links">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <!-- Cambia el número por tu número real sin signos ni espacios, por ejemplo 18090000000 -->
+      <a href="https://wa.me/18090000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </nav>
+
+    <section class="about">
+      <h2>Acerca</h2>
+      <p>Micro-sitio sencillo para presentar contactos rápidos. Diseñado para subir a GitHub Pages.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Aura Ovalles</small>
+  </footer>
+
+  <script>
+    // Relleno automático del año
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
